@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "knowledge-assistant"
+version = "0.0.1"
+description = "Stores and searches through my notes, docs and PDFs"
+requires-python = ">=3.12"
+
+[project.optional-dependencies]
+dev = ["pytest"]
